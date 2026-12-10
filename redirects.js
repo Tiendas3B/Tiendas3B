@@ -80,7 +80,7 @@ const redirects = {
   "/3078": "https://chat.whatsapp.com/DOL8HR8BdfRHeYxMV0TtrX?s=cl&p=a&iam=2", // PAMPITAS
   "/3079": "https://chat.whatsapp.com/GjdElOs59SQFVWP94a3kY2?s=cl&p=i&iam=2", // GALLITOS
   "/3080": "https://chat.whatsapp.com/Cj3gLmYss8HBsFSslnpNNp?s=cl&p=a&iam=2", // 4 DE NOVIEMBRE
-  "/3081": "", // PLAN 4000 (sin enlace)
+  "/3081": "https://chat.whatsapp.com/IF3VT8Q20K47glhyLKWyF4?s=cl&p=a&iam=2", // PLAN 4000 (sin enlace)
   "/3082": "https://chat.whatsapp.com/Idpkphu07W00199LXHPuSz?s=cl&p=a&iam=2", // CONCEPCION
   "/3083": "https://chat.whatsapp.com/Lw7l9p3acFD83vaBgczD2Q?s=cl&p=a&iam=2", // EL CARMEN
   "/3084": "",
