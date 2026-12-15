@@ -71,7 +71,7 @@ const redirects = {
   "/3069": "https://chat.whatsapp.com/EPVcu0hxPq9FduQu3DfUWh?s=cl&p=a&iam=2", // AV 16 DE JULIO
   "/3070": "https://chat.whatsapp.com/LhO5AeaZeSH1gvL5L4oGBO?s=cl&p=a&iam=2", // REFINERIA
   "/3071": "https://chat.whatsapp.com/FdQwryd0jfEEVdtQTNeIt9?s=cl&p=a&iam=2", // VILLA 1ERO DE MAYO
-  "/3072": "https://chat.whatsapp.com/H1jDRfygy3vL0imrcvIVZS?s=cl&p=a&iam=2", // 4 CAÑADAS
+  "/3072": "https://chat.whatsapp.com/EK4rz9fTxAU8QaMnOXPkbz?s=cl&p=a&iam=2", // 4 CAÑADAS
   "/3073": "https://chat.whatsapp.com/LuL6PNEzADCBSYT9VSh1f7?s=cl&p=a&iam=2", // 7 DE ABRIL
   "/3074": "https://chat.whatsapp.com/HsPD6MlomHwJ6YKUKMjJt6?s=cl&p=a&iam=2", // SAN IGNACIO
   "/3075": "https://chat.whatsapp.com/BYRs3tLVicIGSNphI2O8vb?s=cl&p=a&iam=2", // EL FUERTE
