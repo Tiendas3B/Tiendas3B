@@ -88,6 +88,7 @@ const redirects = {
   "/3086": "",
   "/3087": "https://chat.whatsapp.com/Efa3E6TBsi76uWx20Ur3Nn?s=cl&p=a&iam=2", // LOS OLIVOS,
   "/3088": "https://chat.whatsapp.com/EK4rz9fTxAU8QaMnOXPkbz?s=cl&p=a&iam=2", // SAN AURELIO
+  "/3090": "https://chat.whatsapp.com/KzMHRSpOW3n1FslJrqsyBV?s=cl&p=a&iam=2",
 
   // Links Adicionales
   "/chivarumbera01": "https://chat.whatsapp.com/BDFXSiHKkGMIf3M0hToC5s?s=cl&p=a&iam=2",
