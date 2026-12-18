@@ -84,7 +84,7 @@ const redirects = {
   "/3082": "https://chat.whatsapp.com/Idpkphu07W00199LXHPuSz?s=cl&p=a&iam=2", // CONCEPCION
   "/3083": "https://chat.whatsapp.com/Lw7l9p3acFD83vaBgczD2Q?s=cl&p=a&iam=2", // EL CARMEN
   "/3084": "",
-  "/3085": "https://chat.whatsapp.com/ETADt2bnU25EooZT54OhXS?s=cl&p=a&iam=2", // LOS CUSIS
+  "/3085": "https://chat.whatsapp.com/JLWaSeyVYWNEH9oVx0CQpM?s=cl&p=a&iam=2", // LOS CUSIS
   "/3086": "",
   "/3087": "https://chat.whatsapp.com/Efa3E6TBsi76uWx20Ur3Nn?s=cl&p=a&iam=2", // LOS OLIVOS,
   "/3088": "https://chat.whatsapp.com/EK4rz9fTxAU8QaMnOXPkbz?s=cl&p=a&iam=2", // SAN AURELIO
