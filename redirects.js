@@ -88,6 +88,7 @@ const redirects = {
   "/3086": "",
   "/3087": "https://chat.whatsapp.com/Efa3E6TBsi76uWx20Ur3Nn?s=cl&p=a&iam=2", // LOS OLIVOS,
   "/3088": "https://chat.whatsapp.com/EK4rz9fTxAU8QaMnOXPkbz?s=cl&p=a&iam=2", // SAN AURELIO
+  "/3098": "https://chat.whatsapp.com/JNLLdUy2VmCBs6q8UaKMsT?s=cl&p=a&iam=2".
   "/3090": "https://chat.whatsapp.com/KzMHRSpOW3n1FslJrqsyBV?s=cl&p=a&iam=2",
   "/3091": "https://chat.whatsapp.com/ICDwIsLXZvk7yIrZJ4IbLc?s=cl&p=a&iam=2",
 
