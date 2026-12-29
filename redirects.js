@@ -91,6 +91,9 @@ const redirects = {
   "/3098": "https://chat.whatsapp.com/JNLLdUy2VmCBs6q8UaKMsT?s=cl&p=a&iam=2",
   "/3090": "https://chat.whatsapp.com/KzMHRSpOW3n1FslJrqsyBV?s=cl&p=a&iam=2",
   "/3091": "https://chat.whatsapp.com/ICDwIsLXZvk7yIrZJ4IbLc?s=cl&p=a&iam=2",
+  "/3095": "https://chat.whatsapp.com/Ghs99MEyiDoIacbqeD17fR?s=cl&p=i&iam=2",
+  "/3096": "https://chat.whatsapp.com/GtXUlqzpH5Z3CzcCduhI0E?s=cl&p=i&iam=2",
+  "/3097": "https://chat.whatsapp.com/Fnjr5l7LODGBlp6zl81i2i?s=cl&p=i&iam=2",
 
   // Links Adicionales
   "/chivarumbera01": "https://chat.whatsapp.com/BDFXSiHKkGMIf3M0hToC5s?s=cl&p=a&iam=2",
